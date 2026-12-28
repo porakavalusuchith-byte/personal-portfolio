@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PSR Portfolio2</title>
+
+    <style>
+        .container1 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            text-align: left;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet1.jpeg);
+            background-size: cover;
+            
+        }
+        .container2 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            text-align: left;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet2.jpeg);
+            background-size: cover;
+
+        }
+        .container3 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            text-align: left;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet3.jpeg);
+            background-size: cover;
+            color: white;
+
+        }
+        .container4 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: left;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet4.jpeg);
+            background-size: cover;
+
+        }
+        .container5 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet5.jpeg);
+            background-size: cover;
+
+        }
+        .container6 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet6.jpeg);
+            background-size: cover;
+
+        }
+        .container7 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet7.jpeg);
+            background-size: cover;
+
+        }
+        .container8 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: left;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet8.jpeg);
+            background-size: cover;
+
+        }
+        .container9 {
+            height: 100vh;
+            padding: 70px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet9.jpeg);
+            background-size: cover;
+            color: white;
+
+        }
+        .container10 {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            text-align: left;
+            margin: 0;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-image: url(templet10.jpeg);
+            background-size: cover;
+        }
+
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            color: black;
+            background-color: red;
+            border-radius: 20px;
+        }
+        button:hover{
+          background-color: yellow
+        }
+        h1{
+          color: red;
+          margin-left: 250px;
+          font-size: 50px;
+        }
+        h2{
+          color: red;
+          margin-left: 550px;
+          font-size: 60px;
+          text-decoration: underline;
+
+        }
+        h3{
+          color:yellow;
+          margin-left: 550px;
+          margin-top: 30px;;
+
+        }
+        p{
+          color: red;
+        }
+        label{
+          color:aqua;
+          margin-left: 550px;
+        }
+        progress{
+            margin-left: 550px;
+        }
+        ol{
+          color: brown;
+          margin-right: 530px;
+
+        }
+        ul{
+          color: yellow;
+        }
+        th{
+          color: blanchedalmond;
+        }
+        td{
+          color: aqua;
+        }
+        body{
+          background-color: GREY;
+        }
+        .about{
+            color: red;
+            text-decoration: underline;
+            margin: 0;
+            margin-left: 250px;
+            font-size: 60px;
+        }
+        .pass{
+            color: red;
+            font-size: large;
+            margin-left: 1060px;
+
+        }
+        .pass1{
+            color: red;
+            font-size: large;
+            margin-left: 1060px;
+            margin-top: 120px;
+            margin-bottom: 90px;;
+
+        }
+        .pass2{
+            color: red;
+            font-size: large;
+            margin-left: 1060px;
+
+        }
+        .pass3{
+            color: red;
+            font-size: large;
+            margin-left: 1060px;
+            margin-bottom: 70px;
+
+        }
+        .pass4{
+            color: red;
+            font-size: large;
+            margin-left: 1060px;
+            margin-bottom: 50px;
+
+        }
+        .c4-0{
+            color: red;
+            margin-right: 1050px;
+        }
+        .c4-1{
+            margin-right: 1050px;;
+        }
+        .c4-2{
+            margin-right: 400px;
+            color: orange;
+        }
+        table{
+            margin-right: 500px;
+            font-size: 25px;
+        }
+        .c5-0{
+            color: red;
+            margin-right: 1050px;
+        }
+        .c6-0{
+            color : red;
+            margin-right: 550px;
+            margin-top: 120px;
+            
+        }
+        .c6-1{
+            color: yellow;
+            margin-right: 550px;
+        }
+        .c6-2{
+            color:aqua;
+            text-align: left;
+        }
+        .c7-0{
+            text-align: left;
+            margin-left: 900px;
+        }
+        .c8-0{
+            text-align: left;
+            margin-left: 600px;
+        }
+        .c8-1{
+            margin-left: 550px;
+        }
+        .c9-0{
+            margin-right: 500px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container1">
+
+        <h1>Welcome to My Portfolio</h1>
+
+        <div class="buttons">
+            <a href="#about"><button>About Me</button></a>
+            <a href="#skills"><button>Skills</button></a>
+            <a href="#projects"><button>Projects</button></a>
+            <a href="#education"><button>Education</button></a>
+            <a href="#workshops"><button>Workshops</button></a>
+            <a href="#achievements"><button>Achievements</button></a>
+            <a href="#internships"><button>Internships</button></a>
+            <a href="#contact"><button>Contact Me</button></a>
+        </div>
+
+    </div>
+    <div class = "container2" id ="about">
+
+      <br>
+      <p class = "pass1">I am a third-year BTech ECE student at Sri Venkateswara College of Engineering (SVCE). My primary career goal is to become an AI Engineer.</p>
+
+      <p class = "pass2">I am interested in Artificial Intelligence and Machine Learning and am continuously improving my skills in Python, web development, Data Structures, Object-Oriented Programming, databases, and AI tools.</p>
+
+      <h2 class = "about">About Me</h2>
+      <p class = "pass3">Although my academic background is in Electronics and Communication Engineering, I am actively building my software and AI/ML skills to pursue a career in the technology industry.</p>
+
+      <p class = "pass4">My goal is to become a successful AI Engineer and contribute to the advancement of artificial intelligence technology.</p>
+
+
+    </div>
+    <div class = "container3" id ="skills">
+      <h2>Skills</h2>
+      <h3>Web Development</h3>
+      <label>HTML - 90%</label>
+      <progress value="90" max="100"></progress>
+
+      <br><br>  
+
+      <label>CSS - 80%</label>
+      <progress value="80" max="100"></progress>
+
+      <br><br>
+
+      <h3>Programming Language</h3>
+      <label>Python - 50%</label>
+      <progress value="50" max="100"></progress>
+
+      <br><br>
+      
+      <h3>Computer Science</h3>
+      <label>Data Structures - 40%</label>
+      <progress value="40" max="100"></progress>
+
+      <br><br>
+
+      <label>Object-Oriented Programming - 30%</label>
+      <progress value="30" max="100"></progress>
+    </div>
+
+    <div class = "container4" id ="projects">
+      <h2 class = "c4-0">Projects</h2>
+      <ol>
+        <li>Personal Portfolio Website</li>
+        <li>AI Chatbot</li>
+      </ol>
+      <h3 class = "c4-1">Technologies Used for project 1 :</h3>
+      <ul class = "c4-2">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </div>
+
+    <div class = "container5" id ="education">
+      <h2 class = "c5-0">Education</h2>
+      <table border="1">
+        <tr>
+          <th>Degree</th>
+          <th>Institution</th>
+          <th>Percentage/CGPA</th>
+          <th>Year</th>
+        </tr>
+        <tr>
+          <td>BTech ECE</td>
+          <td>Sri Venkateswara College of Engineering (SVCE)</td>
+          <td>8.17 CGPA</td>
+          <td>2024-2028</td>
+        </tr>
+        <tr>
+          <td>Intermediate</td>
+          <td>Narayana Junior College</td>
+          <td>85.2%</td>
+          <td>2022-2024</td>
+        </tr>
+        <tr>
+          <td>10th Class</td>
+          <td>Chaitanya Bharathi High School</td>
+          <td>80.17%</td>
+          <td>2021-2022</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class = "container6" id ="workshops">
+      <h2  class = "c6-0">Certifiations & Workshops</h2>
+      <p>I am currently building my professional certifications and plan to obtain certifications in Python, Web Development, Artificial Intelligence, and Machine Learning in the future.</p>
+      <h3 class = "c6-1">Workshops Completed</h3>
+      <ul class = "c6-2">
+        <li>🚁Drone Workshop</li>
+        <li>🪛Embedded Systems Workshop</li>
+        <li>🔐Cyber Security Workshop</li>
+      </ul>
+
+
+    </div>
+
+    <div class = "container7" id ="achievements">
+      <h2>Achievements</h2>
+      <h3>Embedded Systems Workshop Award</h3>
+      <p class = "c7-0">🎯Participated in an Embedded Systems workshop as part of a team and received an award for our team's work/performance.</p>
+      <p class = "c7-0">🎯These workshops helped me gain exposure to practical applications of emerging technologies</p>
+      
+
+    </div>
+
+    <div class = "container8" id ="internships">
+      <h2>Internships</h2>
+      <p class = "c8-0">I have not completed a professional internship yet.
+      <p class = "c8-0">I am currently developing my technical skills and projects and plan to pursue internships in areas such as:</p>
+      <ul class = "c8-1">
+        <li>Artificial Intelligence</li>
+        <li>Machine Learning</li>
+        <li>Web Development</li>
+        <li>Data Science</li>
+      </ul>
+    </div>
+
+    <div class = "container9" id ="contact">
+      <h2 class = "c9-0">Contact Me</h2>
+      <p>📃Name: P. Suchith</p>
+      <p>📱Phone: 91+ 6300802736</p>
+      <p>📩Email: porakavalusuchith@gmail.com</p>
+      <p>📍Location: Tirupati, Andhra Pradesh, India</p>
+      <br>
+      <p>Career Interest: 1. Artificial Intelligence, 2. Machine Learning, 3. Web Development, 4. Data Science</p>
+      <br>
+
+
+
+
+    </div>
+
+    <div class = "container10">
+      <h1>
+        THE END
+      </h1>
+
+    </div>
+
+
+</body>
+</html>
